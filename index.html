@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kart Sage – Smart Autonomous Shopping System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Syne:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- SCANLINE OVERLAY -->
+<div class="scanlines"></div>
+<div class="grid-bg"></div>
+
+<!-- ═══════════════════ SIDEBAR ═══════════════════ -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-mark">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <polygon points="14,2 26,8 26,20 14,26 2,20 2,8" stroke="#00e5ff" stroke-width="1.5" fill="none"/>
+        <polygon points="14,7 21,11 21,18 14,22 7,18 7,11" fill="#00e5ff" opacity="0.15"/>
+        <circle cx="14" cy="14" r="3" fill="#00e5ff"/>
+      </svg>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-item active" data-page="home" onclick="setPage('home', this)">
+      <div class="nav-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M3 12L12 3l9 9"/><path d="M9 21V12h6v9"/>
+        </svg>
+      </div>
+      <span class="nav-label">HOME</span>
+      <div class="nav-glow"></div>
+    </div>
+    <div class="nav-item" data-page="navigate" onclick="setPage('navigate', this)">
+      <div class="nav-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+        </svg>
+      </div>
+      <span class="nav-label">NAVIGATE</span>
+      <div class="nav-glow"></div>
+    </div>
+    <div class="nav-item" data-page="manual" onclick="setPage('manual', this)">
+      <div class="nav-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>
+        </svg>
+      </div>
+      <span class="nav-label">MANUAL</span>
+      <div class="nav-glow"></div>
+    </div>
+    <div class="nav-item" data-page="billing" onclick="setPage('billing', this)">
+      <div class="nav-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>
+        </svg>
+      </div>
+      <span class="nav-label">BILLING</span>
+      <div class="nav-glow"></div>
+    </div>
+    <div class="nav-item" data-page="admin" onclick="setPage('admin', this)">
+      <div class="nav-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M16.24 7.76a6 6 0 0 1 0 8.49M4.93 19.07a10 10 0 0 1 0-14.14M7.76 16.24a6 6 0 0 1 0-8.49"/>
+        </svg>
+      </div>
+      <span class="nav-label">ADMIN</span>
+      <div class="nav-glow"></div>
+    </div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="system-status-dot"></div>
+  </div>
+</aside>
+
+<!-- ═══════════════════ MAIN WRAPPER ═══════════════════ -->
+<div class="main-wrapper">
+
+  <!-- ═══════════════════ TOPBAR ═══════════════════ -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-kart">Kart</span><span class="brand-sage">Sage</span>
+        <span class="brand-sub">Smart Autonomous Shopping System</span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="status-pill active">
+        <span class="status-dot pulse"></span>
+        <span>ACTIVE</span>
+      </div>
+
+      <div class="stat-chip">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2">
+          <path d="M1.05 12a11 11 0 0 1 21.9 0"/><path d="M4.72 12a8 8 0 0 1 14.56 0"/><path d="M8.36 12a4 4 0 0 1 7.27 0"/>
+        </svg>
+        <span>5G</span>
+      </div>
+
+      <div class="stat-chip battery-chip">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2">
+          <rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2" stroke-linecap="round" stroke-width="3"/>
+        </svg>
+        <span id="topbar-battery">88%</span>
+      </div>
+
+      <div class="stat-chip">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2">
+          <path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"/><circle cx="12" cy="9" r="2.5"/>
+        </svg>
+        <span>Ludhiana, India</span>
+      </div>
+
+      <button class="profile-btn" onclick="showToast('Profile settings coming soon')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+        </svg>
+        <span>Profile</span>
+      </button>
+
+      <button class="icon-btn" onclick="showToast('1 new alert')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+        <div class="notif-badge">1</div>
+      </button>
+
+      <button class="icon-btn" onclick="showToast('System settings')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M4.93 19.07l1.41-1.41M19.07 19.07l-1.41-1.41M4.93 4.93l1.41 1.41M21 12h-2M5 12H3M12 21v-2M12 5V3"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════ PAGE CONTENT ═══════════════════ -->
+  <main class="content" id="page-home">
+    <div class="page-title">
+      <h1>Main Home <span class="accent">Dashboard</span></h1>
+      <div class="live-timestamp" id="timestamp">--:--:--</div>
+    </div>
+
+    <!-- DASHBOARD GRID -->
+    <div class="dashboard-grid">
+
+      <!-- ── CAMERA FEED ── -->
+      <div class="card camera-card">
+        <div class="card-header">
+          <span class="card-label">LIVE CAMERA FEED</span>
+          <div class="card-badges">
+            <span class="badge red-badge"><span class="dot-pulse red"></span> Live View</span>
+            <span class="badge">30fps</span>
+          </div>
+        </div>
+        <div class="camera-viewport">
+          <div class="camera-scene">
+            <!-- Animated store aisle simulation -->
+            <div class="aisle-bg">
+              <div class="shelf shelf-left">
+                <div class="shelf-row" style="--d:0"></div>
+                <div class="shelf-row" style="--d:1"></div>
+                <div class="shelf-row" style="--d:2"></div>
+                <div class="shelf-row" style="--d:3"></div>
+              </div>
+              <div class="aisle-floor"></div>
+              <div class="shelf shelf-right">
+                <div class="shelf-row" style="--d:0"></div>
+                <div class="shelf-row" style="--d:1"></div>
+                <div class="shelf-row" style="--d:2"></div>
+                <div class="shelf-row" style="--d:3"></div>
+              </div>
+              <div class="cart-silhouette">
+                <svg width="70" height="55" viewBox="0 0 70 55" fill="none">
+                  <path d="M5 5h10l8 28h30l6-20H20" stroke="rgba(0,229,255,0.7)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="27" cy="47" r="4" stroke="rgba(0,229,255,0.7)" stroke-width="2"/>
+                  <circle cx="47" cy="47" r="4" stroke="rgba(0,229,255,0.7)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="detection-box"></div>
+              <div class="scan-line-cam"></div>
+            </div>
+          </div>
+          <div class="camera-overlay-tl">CAM_01 · WIDE</div>
+          <div class="camera-overlay-tr" id="cam-fps">30 FPS</div>
+          <div class="rec-indicator"><span class="dot-pulse red"></span> REC</div>
+          <div class="camera-crosshair">
+            <div class="ch-h"></div><div class="ch-v"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── CART STATUS ── -->
+      <div class="card status-card">
+        <div class="card-header">
+          <span class="card-label">CART STATUS PANEL</span>
+        </div>
+        <div class="status-grid">
+          <div class="stat-block">
+            <div class="stat-label">DISTANCE</div>
+            <div class="stat-value" id="stat-distance">1.8<span class="stat-unit">m</span></div>
+          </div>
+          <div class="stat-block highlight">
+            <div class="stat-label">SPEED</div>
+            <div class="stat-value" id="stat-speed">Medium</div>
+            <div class="stat-sub" id="stat-speed-ms">1.2 m/s</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-label">MODE</div>
+            <div class="stat-value mode-val">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2" style="vertical-align:middle;margin-right:4px"><path d="M13 5l7 7-7 7M5 12h14"/></svg>
+              <span id="stat-mode">Follow</span>
+            </div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-label">BATTERY</div>
+            <div class="stat-value" id="stat-battery">88<span class="stat-unit">%</span></div>
+            <div class="battery-bar-wrap"><div class="battery-bar" id="battery-bar" style="width:88%"></div></div>
+          </div>
+        </div>
+
+        <div class="obstacle-alert safe" id="obstacle-alert">
+          <div class="alert-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="alert-text">
+            <div class="alert-title" id="alert-title">OBSTACLE ALERT</div>
+            <div class="alert-sub" id="alert-sub">No Obstacles Detected · Path Clear</div>
+          </div>
+          <div class="alert-status-dot" id="alert-dot"></div>
+        </div>
+
+        <!-- Mini graph -->
+        <div class="mini-graph">
+          <canvas id="speedGraph" width="260" height="50"></canvas>
+        </div>
+      </div>
+
+      <!-- ── QUICK CONTROLS ── -->
+      <div class="card controls-card">
+        <div class="card-header">
+          <span class="card-label">QUICK CONTROLS</span>
+        </div>
+        <div class="controls-grid">
+          <button class="ctrl-btn active-ctrl" id="btn-follow" onclick="activateCtrl('follow', this)">
+            <div class="ctrl-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="8" r="3"/><path d="M6 20v-1a6 6 0 0 1 12 0v1"/>
+              </svg>
+            </div>
+            <span>FOLLOW ME</span>
+            <div class="ctrl-glow"></div>
+          </button>
+          <button class="ctrl-btn" id="btn-navigate" onclick="activateCtrl('navigate', this)">
+            <div class="ctrl-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+              </svg>
+            </div>
+            <span>NAVIGATE</span>
+            <div class="ctrl-glow"></div>
+          </button>
+          <button class="ctrl-btn" id="btn-manual" onclick="activateCtrl('manual', this)">
+            <div class="ctrl-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>
+              </svg>
+            </div>
+            <span>MANUAL</span>
+            <div class="ctrl-glow"></div>
+          </button>
+          <button class="ctrl-btn stop-btn" id="btn-stop" onclick="triggerStop(this)">
+            <div class="ctrl-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+              </svg>
+            </div>
+            <span>STOP</span>
+            <div class="ctrl-glow red-glow"></div>
+          </button>
+        </div>
+        <div class="ctrl-status-bar">
+          <div class="csb-item">
+            <span>Mode</span>
+            <strong id="csb-mode">Follow Me</strong>
+          </div>
+          <div class="csb-divider"></div>
+          <div class="csb-item">
+            <span>Status</span>
+            <strong id="csb-status" class="green-text">Running</strong>
+          </div>
+          <div class="csb-divider"></div>
+          <div class="csb-item">
+            <span>Uptime</span>
+            <strong id="csb-uptime">00:00:00</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── NAVIGATION ── -->
+      <div class="card nav-card">
+        <div class="card-header">
+          <span class="card-label">NAVIGATION SECTION</span>
+        </div>
+        <div class="nav-search-wrap">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="text" id="nav-search" class="nav-search" placeholder="Search item (e.g., Bread)" oninput="searchItem(this.value)"/>
+          <button class="search-btn" onclick="searchItem(document.getElementById('nav-search').value)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <div class="compass-wrap">
+          <div class="compass-ring outer-ring">
+            <span class="compass-label n">N</span>
+            <span class="compass-label s">S</span>
+            <span class="compass-label e">E</span>
+            <span class="compass-label w">W</span>
+          </div>
+          <div class="compass-ring inner-ring"></div>
+          <div class="compass-arrow" id="compass-arrow">
+            <svg width="36" height="36" viewBox="0 0 36 36">
+              <polygon points="18,2 24,28 18,24 12,28" fill="#00e5ff" opacity="0.95"/>
+              <polygon points="18,34 12,8 18,12 24,8" fill="rgba(0,229,255,0.25)"/>
+            </svg>
+          </div>
+          <div class="compass-center"></div>
+        </div>
+
+        <div class="nav-dest" id="nav-dest">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <span id="nav-dest-text">Directional Arrow — AirTag Style</span>
+        </div>
+
+        <button class="nav-start-btn" id="nav-start-btn" onclick="startNavigation()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <span id="nav-btn-text">Start Navigation</span>
+        </button>
+
+        <div class="route-info" id="route-info" style="display:none">
+          <div class="route-metric"><span>ETA</span><strong id="route-eta">~2 min</strong></div>
+          <div class="route-metric"><span>Distance</span><strong id="route-dist">~45m</strong></div>
+          <div class="route-metric"><span>Aisle</span><strong id="route-aisle">A-3</strong></div>
+        </div>
+      </div>
+
+      <!-- ── BILLING ── -->
+      <div class="card billing-card">
+        <div class="card-header">
+          <span class="card-label">BILLING SECTION</span>
+          <button class="add-item-btn" onclick="addRandomItem()">+ ADD ITEM</button>
+        </div>
+        <div class="billing-summary">
+          <div class="billing-total">
+            <div class="bill-label">CURRENT ORDER</div>
+            <div class="bill-amount">₹<span id="bill-total">4,950.75</span></div>
+          </div>
+          <div class="billing-count">
+            <div class="bill-label">ITEMS</div>
+            <div class="bill-items-count"><span id="bill-count">14</span></div>
+          </div>
+        </div>
+
+        <div class="items-list" id="items-list">
+          <!-- Items injected by JS -->
+        </div>
+
+        <button class="view-bill-btn" onclick="openBillModal()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          VIEW BILL
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </button>
+      </div>
+
+    </div><!-- /dashboard-grid -->
+  </main>
+
+  <!-- ═══════ OTHER PAGES ═══════ -->
+  <main class="content hidden" id="page-navigate">
+    <div class="page-title"><h1>Store <span class="accent">Navigation</span></h1></div>
+    <div class="placeholder-page">
+      <div class="placeholder-icon">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+      </div>
+      <p>Navigate to any product in the store using AI-powered pathfinding.</p>
+      <button class="nav-start-btn" style="max-width:220px;margin:auto" onclick="setPage('home', document.querySelector('[data-page=home]'))">← Back to Dashboard</button>
+    </div>
+  </main>
+  <main class="content hidden" id="page-manual">
+    <div class="page-title">
+      <h1>Motor <span class="accent">Control</span></h1>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <div class="live-timestamp" id="manual-ping-badge">
+          <span class="status-dot pulse" style="background:#00ff9d;width:6px;height:6px;display:inline-block;border-radius:50%;margin-right:5px;"></span>
+          L298N · Arduino UNO
+        </div>
+        <div class="live-timestamp" id="assist-badge" style="color:#00ff9d;border-color:rgba(0,255,157,0.3);background:rgba(0,255,157,0.06);">
+          <span style="background:#00ff9d;width:5px;height:5px;display:inline-block;border-radius:50%;margin-right:4px;box-shadow:0 0 6px #00ff9d;"></span>
+          Assist Enabled
+        </div>
+      </div>
+    </div>
+
+    <div class="motor-control-grid">
+
+      <!-- ── LEFT: MOTOR VISUALIZER ────────────────────── -->
+      <div class="card motor-viz-card">
+        <div class="card-header">
+          <span class="card-label">MOTOR STATE VISUALIZER</span>
+          <div class="card-badges">
+            <span class="badge" id="viz-pwm-badge">PWM 180</span>
+            <span class="badge" id="viz-dir-badge">IDLE</span>
+          </div>
+        </div>
+
+        <!-- Cart top-down view -->
+        <div class="cart-topdown">
+          <div class="cart-body-outline">
+            <!-- Left motor -->
+            <div class="motor-block motor-left" id="motor-block-left">
+              <div class="motor-wheel" id="wheel-left">
+                <div class="wheel-stripe"></div>
+                <div class="wheel-stripe s2"></div>
+              </div>
+              <div class="motor-label">LEFT<br>MOTOR A</div>
+              <div class="motor-dir-arrow" id="motor-dir-left">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+              </div>
+            </div>
+
+            <!-- Cart center icon -->
+            <div class="cart-center-icon">
+              <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+                <rect x="6" y="4" width="32" height="36" rx="6" stroke="rgba(0,229,255,0.3)" stroke-width="1.6" fill="none"/>
+                <circle cx="22" cy="22" r="5" fill="rgba(0,229,255,0.12)" stroke="rgba(0,229,255,0.5)" stroke-width="1"/>
+                <path d="M22 17v10M17 22h10" stroke="rgba(0,229,255,0.4)" stroke-width="1"/>
+                <text x="22" y="40" fill="rgba(0,229,255,0.35)" font-size="5" text-anchor="middle" font-family="monospace">CART</text>
+              </svg>
+            </div>
+
+            <!-- Right motor -->
+            <div class="motor-block motor-right" id="motor-block-right">
+              <div class="motor-wheel" id="wheel-right">
+                <div class="wheel-stripe"></div>
+                <div class="wheel-stripe s2"></div>
+              </div>
+              <div class="motor-label">RIGHT<br>MOTOR B</div>
+              <div class="motor-dir-arrow" id="motor-dir-right">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direction indicator text -->
+          <div class="cart-direction-text" id="cart-direction-text">STOPPED</div>
+        </div>
+
+        <!-- Pin config reference -->
+        <div class="pin-config-strip">
+          <div class="pin-group">
+            <span class="pin-title">MOTOR A (LEFT)</span>
+            <div class="pin-row"><span class="pin-name">IN1</span><span class="pin-val">→ D8</span></div>
+            <div class="pin-row"><span class="pin-name">IN2</span><span class="pin-val">→ D9</span></div>
+            <div class="pin-row"><span class="pin-name">ENA</span><span class="pin-val">→ D5 (PWM)</span></div>
+          </div>
+          <div class="pin-divider"></div>
+          <div class="pin-group">
+            <span class="pin-title">MOTOR B (RIGHT)</span>
+            <div class="pin-row"><span class="pin-name">IN3</span><span class="pin-val">→ D10</span></div>
+            <div class="pin-row"><span class="pin-name">IN4</span><span class="pin-val">→ D11</span></div>
+            <div class="pin-row"><span class="pin-name">ENB</span><span class="pin-val">→ D6 (PWM)</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── CENTER: DRIVE PAD ─────────────────────────── -->
+      <div class="card drive-pad-card">
+        <div class="card-header">
+          <span class="card-label">DIRECTIONAL DRIVE PAD</span>
+        </div>
+
+        <!-- Speed slider -->
+        <div class="speed-control-wrap">
+          <div class="speed-label-row">
+            <span class="speed-label-text">MOTOR SPEED</span>
+            <span class="speed-value-text" id="speed-slider-val">180</span>
+          </div>
+          <input type="range" id="speed-slider" class="speed-slider" min="0" max="255" value="180" oninput="updateSpeedSlider(this.value)"/>
+          <div class="speed-range-labels">
+            <span>0</span>
+            <span>64</span>
+            <span>128</span>
+            <span>192</span>
+            <span>255</span>
+          </div>
+        </div>
+
+        <!-- D-Pad -->
+        <div class="manual-drive-pad">
+          <button class="manual-action-btn direction-btn forward-btn" id="manual-forward-btn" data-drive-command="forward" onclick="manualDrive('forward', this)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            FORWARD
+          </button>
+          <div class="manual-drive-row">
+            <button class="manual-action-btn direction-btn" id="manual-left-btn" data-drive-command="left" onclick="manualDrive('left', this)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              LEFT
+            </button>
+            <button class="manual-action-btn stop-action-btn" id="manual-stop-btn" data-drive-command="stop" onclick="triggerStop(this)">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+              STOP
+            </button>
+            <button class="manual-action-btn direction-btn" id="manual-right-btn" data-drive-command="right" onclick="manualDrive('right', this)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              RIGHT
+            </button>
+          </div>
+          <button class="manual-action-btn direction-btn backward-btn" id="manual-backward-btn" data-drive-command="backward" onclick="manualDrive('backward', this)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+            BACKWARD
+          </button>
+        </div>
+
+        <!-- Keyboard shortcut hint -->
+        <div class="kbd-hint">
+          <span class="kbd-key">↑</span><span class="kbd-key">↓</span><span class="kbd-key">←</span><span class="kbd-key">→</span>
+          <span class="kbd-text">Arrow keys also work</span>
+        </div>
+      </div>
+
+      <!-- ── RIGHT: STATUS PANEL ───────────────────────── -->
+      <div class="card motor-status-card">
+        <div class="card-header">
+          <span class="card-label">CONNECTION & STATUS</span>
+        </div>
+
+        <!-- Serial status -->
+        <div class="serial-status-block" id="serial-status-block">
+          <div class="serial-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M2 12h4l3-9 4 18 3-9h6"/>
+            </svg>
+          </div>
+          <div class="serial-info">
+            <div class="serial-title" id="manual-serial-status">Serial: Waiting</div>
+            <div class="serial-sub" id="serial-port-display">Port: AUTO</div>
+          </div>
+          <div class="serial-dot" id="serial-dot"></div>
+        </div>
+
+        <!-- Motor status chips -->
+        <div class="motor-status-chips">
+          <div class="motor-chip" id="manual-motor-status">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            Motor: OFF
+          </div>
+          <div class="motor-chip" id="manual-direction-status">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            Direction: STOP
+          </div>
+        </div>
+
+        <!-- H-Bridge Logic Table -->
+        <div class="hbridge-table-wrap">
+          <div class="hbridge-title">H-BRIDGE LOGIC</div>
+          <table class="hbridge-table">
+            <thead>
+              <tr><th>CMD</th><th>IN1</th><th>IN2</th><th>IN3</th><th>IN4</th></tr>
+            </thead>
+            <tbody>
+              <tr id="hb-row-F"><td>F</td><td class="h">H</td><td class="l">L</td><td class="h">H</td><td class="l">L</td></tr>
+              <tr id="hb-row-B"><td>B</td><td class="l">L</td><td class="h">H</td><td class="l">L</td><td class="h">H</td></tr>
+              <tr id="hb-row-L"><td>L</td><td class="l">L</td><td class="h">H</td><td class="h">H</td><td class="l">L</td></tr>
+              <tr id="hb-row-R"><td>R</td><td class="h">H</td><td class="l">L</td><td class="l">L</td><td class="h">H</td></tr>
+              <tr id="hb-row-S"><td>S</td><td class="l">L</td><td class="l">L</td><td class="l">L</td><td class="l">L</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Last command & message -->
+        <div class="last-cmd-block">
+          <div class="last-cmd-label">LAST SERIAL COMMAND</div>
+          <div class="last-cmd-value" id="last-cmd-display">S</div>
+        </div>
+
+        <div class="manual-note" id="manual-hardware-message">
+          Tap a direction to keep moving until you send STOP.
+        </div>
+      </div>
+
+    </div><!-- /motor-control-grid -->
+  </main>
+  <main class="content hidden" id="page-billing">
+    <div class="page-title"><h1>Billing <span class="accent">Center</span></h1></div>
+    <div class="placeholder-page">
+      <div class="placeholder-icon">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+      </div>
+      <p>Full billing and payment interface for your shopping session.</p>
+      <button class="nav-start-btn" style="max-width:220px;margin:auto" onclick="openBillModal()">View Current Bill</button>
+    </div>
+  </main>
+  <main class="content hidden" id="page-admin">
+    <div class="page-title"><h1>System <span class="accent">Admin</span></h1></div>
+    <div class="placeholder-page">
+      <div class="placeholder-icon">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 19.07a10 10 0 0 1 0-14.14"/></svg>
+      </div>
+      <p>System diagnostics, cart management, and admin configuration.</p>
+    </div>
+  </main>
+
+</div><!-- /main-wrapper -->
+
+<!-- ═══════════════════ BILL MODAL ═══════════════════ -->
+<div class="modal-overlay" id="bill-modal" onclick="closeBillModal(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>Full Bill <span class="accent">Receipt</span></h2>
+      <button class="modal-close" onclick="closeBillModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body">
+      <!-- Filled by JS -->
+    </div>
+    <div class="modal-footer">
+      <div class="modal-total">TOTAL: ₹<span id="modal-total">0</span></div>
+      <button class="nav-start-btn" style="width:auto;padding:0 28px" onclick="showToast('Payment gateway coming soon!');closeBillModal()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg>
+        PAY NOW
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ TOAST ═══════════════════ -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

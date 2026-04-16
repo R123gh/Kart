@@ -1,0 +1,323 @@
+2026-04-08 18:37:30,930 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-08 18:37:30,932 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-08 18:37:30,936 INFO werkzeug:  * Restarting with stat
+2026-04-08 18:37:31,860 WARNING werkzeug:  * Debugger is active!
+2026-04-08 18:37:31,870 INFO werkzeug:  * Debugger PIN: 237-401-419
+2026-04-08 18:37:33,939 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:37:33] "GET / HTTP/1.1" 200 -
+2026-04-08 18:37:54,210 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:37:54] "[33mGET /locator HTTP/1.1[0m" 404 -
+2026-04-08 18:37:54,443 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:37:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-08 18:38:48,281 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:38:48] "HEAD / HTTP/1.1" 200 -
+2026-04-08 18:39:00,911 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:23,925 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:23] "[33mGET /locator HTTP/1.1[0m" 404 -
+2026-04-08 18:39:24,975 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:24] "[33mGET /locator HTTP/1.1[0m" 404 -
+2026-04-08 18:39:30,025 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:30] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-08 18:39:30,081 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:30] "[36mGET /style.css HTTP/1.1[0m" 304 -
+2026-04-08 18:39:30,081 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:30] "GET /script.js HTTP/1.1" 200 -
+2026-04-08 18:39:30,373 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:30] "GET /api/cart HTTP/1.1" 200 -
+2026-04-08 18:39:30,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:30,413 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:30] "GET /api/admin/items HTTP/1.1" 200 -
+2026-04-08 18:39:31,403 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:31] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:32,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:33,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:33] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:34,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:35,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:35] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:36,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:37,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:38,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:39,399 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:39] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:40,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:41,416 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:41] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:42,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:43,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:43] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:43,477 INFO serial_controller: Opening Arduino serial connection on COM7 at 9600 baud
+2026-04-08 18:39:44,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:45,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:45] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:45,518 INFO serial_controller: Sent command 'forward' as 'F' on COM7
+2026-04-08 18:39:45,520 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:45] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:39:46,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:47,280 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:39:47,281 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:47] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:39:47,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:47] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:48,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:49,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:49] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:50,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:51,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:51] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:51,579 INFO serial_controller: Sent command 'backward' as 'B' on COM7
+2026-04-08 18:39:51,581 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:51] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:39:52,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:53,415 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:53] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:53,796 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:39:53,796 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:53] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:39:54,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:55,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:55] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:55,888 INFO serial_controller: Sent command 'forward' as 'F' on COM7
+2026-04-08 18:39:55,889 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:55] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:39:56,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:57,268 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:39:57,270 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:57] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:39:57,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:57] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:58,036 INFO serial_controller: Sent command 'backward' as 'B' on COM7
+2026-04-08 18:39:58,038 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:58] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:39:58,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:59,400 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:59] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:39:59,493 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:39:59,494 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:39:59] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:00,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:00,652 INFO serial_controller: Sent command 'right' as 'R' on COM7
+2026-04-08 18:40:00,654 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:00] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:01,400 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:01] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:02,098 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:40:02,098 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:02] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:02,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:03,034 INFO serial_controller: Sent command 'left' as 'L' on COM7
+2026-04-08 18:40:03,037 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:03] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:03,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:03] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:03,917 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:40:03,918 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:03] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:04,397 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:05,225 INFO serial_controller: Sent command 'front_left' as 'G' on COM7
+2026-04-08 18:40:05,228 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:05] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:05,415 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:05] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:06,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:06,692 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:40:06,694 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:06] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:07,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:07] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:07,640 INFO serial_controller: Sent command 'front_right' as 'I' on COM7
+2026-04-08 18:40:07,642 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:07] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:08,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:08,582 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:40:08,584 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:08] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:09,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:09] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:09,481 INFO serial_controller: Sent command 'back_left' as 'H' on COM7
+2026-04-08 18:40:09,482 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:09] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:10,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:10,916 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:40:10,919 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:10] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:11,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:11] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:11,713 INFO serial_controller: Sent command 'back_right' as 'J' on COM7
+2026-04-08 18:40:11,716 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:11] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:12,403 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:13,215 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:40:13,217 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:13] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:13,418 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:13] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:14,402 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:15,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:15] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:16,403 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:17,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:17] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:18,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:18,782 INFO serial_controller: Sent command 'back_left' as 'H' on COM7
+2026-04-08 18:40:18,786 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:18] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:19,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:19] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:19,732 INFO serial_controller: Sent command 'backward' as 'B' on COM7
+2026-04-08 18:40:19,734 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:19] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:20,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:21,051 INFO serial_controller: Sent command 'back_right' as 'J' on COM7
+2026-04-08 18:40:21,053 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:21] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:21,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:21] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:22,181 INFO serial_controller: Sent command 'back_right' as 'J' on COM7
+2026-04-08 18:40:22,182 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:22] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:22,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:22,914 INFO serial_controller: Sent command 'right' as 'R' on COM7
+2026-04-08 18:40:22,917 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:22] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:23,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:23] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:24,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:24,536 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:40:24,538 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:24] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:40:25,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:25] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:26,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:27,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:27] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:28,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:29,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:29] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:30,416 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:31,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:31] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:32,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:33,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:33] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:34,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:35,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:35] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:36,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:37,416 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:38,416 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:39,417 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:39] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:40,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:41,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:41] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:42,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:43,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:43] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:44,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:45,403 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:45] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:46,419 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:47,437 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:47] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:48,417 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:49,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:49] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:50,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:51,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:51] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:52,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:53,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:53] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:54,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:55,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:55] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:56,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:57,413 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:57] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:58,418 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:40:59,417 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:40:59] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:00,403 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:01,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:01] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:02,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:03,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:03] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:04,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:05,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:05] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:06,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:07,403 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:07] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:08,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:09,413 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:09] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:10,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:11,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:11] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:12,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:13,409 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:13] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:14,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:15,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:15] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:16,407 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:17,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:17] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:18,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:19,419 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:19] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:20,418 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:21,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:21] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:22,416 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:23,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:23] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:24,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:25,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:25] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:26,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:27,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:27] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:28,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:29,403 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:29] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:30,418 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:31,418 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:31] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:32,416 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:33,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:33] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:34,415 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:35,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:35] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:35,805 INFO serial_controller: Sent command 'forward' as 'F' on COM7
+2026-04-08 18:41:35,807 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:35] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:36,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:37,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:37,765 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:41:37,768 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:37] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:38,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:39,397 INFO serial_controller: Sent command 'backward' as 'B' on COM7
+2026-04-08 18:41:39,400 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:39] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:39,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:39] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:40,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:41,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:41] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:42,117 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:41:42,119 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:42] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:42,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:42,959 INFO serial_controller: Sent command 'front_right' as 'I' on COM7
+2026-04-08 18:41:42,962 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:42] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:43,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:43] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:44,414 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:44,581 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:41:44,581 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:44] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:45,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:45] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:45,461 INFO serial_controller: Sent command 'front_left' as 'G' on COM7
+2026-04-08 18:41:45,462 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:45] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:46,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:46,620 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:41:46,622 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:46] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:47,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:47] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:47,586 INFO serial_controller: Sent command 'left' as 'L' on COM7
+2026-04-08 18:41:47,587 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:47] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:48,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:48,955 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:41:48,958 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:48] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:49,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:49] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:49,766 INFO serial_controller: Sent command 'right' as 'R' on COM7
+2026-04-08 18:41:49,768 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:49] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:50,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:51,078 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:41:51,080 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:51] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:51,405 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:51] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:51,941 INFO serial_controller: Sent command 'back_left' as 'H' on COM7
+2026-04-08 18:41:51,942 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:51] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:52,419 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:53,415 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:53] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:53,706 INFO serial_controller: Sent command 'backward' as 'B' on COM7
+2026-04-08 18:41:53,712 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:53] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:54,394 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:55,203 INFO serial_controller: Sent command 'back_right' as 'J' on COM7
+2026-04-08 18:41:55,205 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:55] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:55,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:55] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:56,118 INFO serial_controller: Sent command 'stop' as 'S' on COM7
+2026-04-08 18:41:56,120 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:56] "POST /api/control HTTP/1.1" 200 -
+2026-04-08 18:41:56,413 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:57,413 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:57] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:58,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:41:59,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:41:59] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:00,410 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:01,406 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:01] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:02,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:03,411 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:03] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:04,402 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:05,404 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:05] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:06,395 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:07,415 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:07] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:08,412 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:09,913 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:09] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:10,923 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:11,915 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:11] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:12,925 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:13,922 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:13] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:14,918 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:15,918 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:15] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:16,916 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:17,916 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:17] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:18,915 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:19,912 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:19] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:20,922 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:21,924 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:21] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:22,913 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:23,926 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:23] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:24,910 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:25,913 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:25] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:26,913 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:27,911 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:27] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:28,943 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:29,906 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:29] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:30,917 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:31,914 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:31] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:32,912 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:33,914 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:33] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:34,917 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:35,920 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:35] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:36,915 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:37,912 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:38,911 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:39,924 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:39] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:40,921 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:41,919 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:41] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:42,923 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:43,922 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:43] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:44,924 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:45,930 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:45] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:46,924 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:47,923 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:47] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:48,922 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:49,920 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:49] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:50,909 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:51,921 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:51] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:52,923 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:53,925 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:53] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:54,918 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:55,913 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:55] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:56,924 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:57,911 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:57] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:58,927 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:42:59,915 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:42:59] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:00,910 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:01,909 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:01] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:02,913 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:03,912 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:03] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:04,920 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:05,920 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:05] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:06,921 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:07,918 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:07] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:39,000 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:39] "GET /api/status HTTP/1.1" 200 -
+2026-04-08 18:43:39,408 INFO werkzeug: 127.0.0.1 - - [08/Apr/2026 18:43:39] "GET /api/status HTTP/1.1" 200 -
